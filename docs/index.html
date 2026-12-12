@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8de">
+  <meta name="description" content="SHOKU 食帖，把平常的一餐认真做好。清楚的食材清单，大字逐步烹饪。">
+  <title>SHOKU 食帖 · 家常菜谱</title>
+  <link rel="preload" as="font" crossorigin href="./assets/ink.woff2" type="font/woff2"><link rel="icon" href="./assets/cat.webp">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./recipes.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div id="app"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirm-dialog"><h2>重新开始计时？</h2><p>正在进行的计时会结束，换成这一步的计时。</p><div class="dialog-actions"><button id="dialog-cancel" class="secondary">保留原计时</button><button id="dialog-confirm" class="primary">开始新计时</button></div></dialog>
+</body>
+</html>
